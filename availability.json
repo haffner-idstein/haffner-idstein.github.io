@@ -1,14 +1,13 @@
 {
   "meta": {
-    "generated_at": "2026-11-29T22:03:24Z",
+    "generated_at": "2026-11-30T03:54:55Z",
     "source": "booking.com iCal",
-    "range_start": "2026-11-29",
+    "range_start": "2026-11-30",
     "range_end": "2027-06-30",
     "horizon_months": 8,
     "rule": "arrival_and_departure_days_busy"
   },
   "busy_dates": [
-    "2026-11-29",
     "2026-11-30",
     "2026-12-01",
     "2026-12-04",
